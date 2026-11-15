@@ -1,0 +1,247 @@
+2026-11-14 23:06:03  wake listener starting (MK_85_FINAL-18)
+2026-11-14 23:06:03  microphone online: cloud Gemini STT (gemini-flash-lite-latest)
+2026-11-14 23:06:31  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:06:44  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:06:55  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:06:55  SYSTEM: Cloud speech failed 3 times in a row - resting the microphone for 30 seconds before retrying.
+2026-11-14 23:07:30  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:07:36  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:07:41  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:07:41  SYSTEM: Cloud speech failed 3 times in a row - resting the microphone for 30 seconds before retrying.
+2026-11-14 23:09:07  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:09:25  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:10:29  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:10:29  SYSTEM: Cloud speech failed 3 times in a row - resting the microphone for 30 seconds before retrying.
+2026-11-14 23:14:38  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:14:45  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:14:50  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:14:50  SYSTEM: Cloud speech failed 3 times in a row - resting the microphone for 30 seconds before retrying.
+2026-11-14 23:15:24  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:15:36  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:15:43  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:15:43  SYSTEM: Cloud speech failed 3 times in a row - resting the microphone for 30 seconds before retrying.
+2026-11-14 23:16:34  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:16:42  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:16:48  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:16:48  SYSTEM: Cloud speech failed 3 times in a row - resting the microphone for 30 seconds before retrying.
+2026-11-14 23:17:26  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:17:35  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:18:25  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:18:25  SYSTEM: Cloud speech failed 3 times in a row - resting the microphone for 30 seconds before retrying.
+2026-11-14 23:19:07  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:19:22  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:19:36  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:19:36  SYSTEM: Cloud speech failed 3 times in a row - resting the microphone for 30 seconds before retrying.
+2026-11-14 23:20:13  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:20:20  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:20:28  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:20:28  SYSTEM: Cloud speech failed 3 times in a row - resting the microphone for 30 seconds before retrying.
+2026-11-14 23:21:05  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:21:17  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:21:24  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:21:24  SYSTEM: Cloud speech failed 3 times in a row - resting the microphone for 30 seconds before retrying.
+2026-11-14 23:22:03  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:22:07  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:22:18  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:22:18  SYSTEM: Cloud speech failed 3 times in a row - resting the microphone for 30 seconds before retrying.
+2026-11-14 23:23:04  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:23:09  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:23:14  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:23:14  SYSTEM: Cloud speech failed 3 times in a row - resting the microphone for 30 seconds before retrying.
+2026-11-14 23:23:52  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:24:01  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:24:08  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:24:08  SYSTEM: Cloud speech failed 3 times in a row - resting the microphone for 30 seconds before retrying.
+2026-11-14 23:24:42  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:24:56  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:25:01  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:25:01  SYSTEM: Cloud speech failed 3 times in a row - resting the microphone for 30 seconds before retrying.
+2026-11-14 23:25:41  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:25:49  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:25:54  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:25:54  SYSTEM: Cloud speech failed 3 times in a row - resting the microphone for 30 seconds before retrying.
+2026-11-14 23:27:53  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-14 23:28:16  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000044642\\base_library.zip'>
+2026-11-15 09:56:01  wake listener starting (MK_85_FINAL-18)
+2026-11-15 09:56:01  microphone online: cloud Gemini STT (gemini-flash-lite-latest)
+2026-11-15 10:00:39  a sentence without 'jarvis' in it; ignored
+2026-11-15 10:12:31  a sentence without 'jarvis' in it; ignored
+2026-11-15 10:14:28  a sentence without 'jarvis' in it; ignored
+2026-11-15 10:18:10  a sentence without 'jarvis' in it; ignored
+2026-11-15 10:28:01  a sentence without 'jarvis' in it; ignored
+2026-11-15 10:30:15  a sentence without 'jarvis' in it; ignored
+2026-11-15 10:30:27  a sentence without 'jarvis' in it; ignored
+2026-11-15 10:30:33  a sentence without 'jarvis' in it; ignored
+2026-11-15 10:30:39  a sentence without 'jarvis' in it; ignored
+2026-11-15 10:31:23  a sentence without 'jarvis' in it; ignored
+2026-11-15 10:31:33  a sentence without 'jarvis' in it; ignored
+2026-11-15 10:31:39  a sentence without 'jarvis' in it; ignored
+2026-11-15 10:31:43  a sentence without 'jarvis' in it; ignored
+2026-11-15 10:31:50  a sentence without 'jarvis' in it; ignored
+2026-11-15 10:32:03  a sentence without 'jarvis' in it; ignored
+2026-11-15 10:32:09  a sentence without 'jarvis' in it; ignored
+2026-11-15 10:32:17  a sentence without 'jarvis' in it; ignored
+2026-11-15 10:32:21  a sentence without 'jarvis' in it; ignored
+2026-11-15 10:32:39  a sentence without 'jarvis' in it; ignored
+2026-11-15 10:34:39  a sentence without 'jarvis' in it; ignored
+2026-11-15 10:42:28  a sentence without 'jarvis' in it; ignored
+2026-11-15 10:46:34  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:11:07  wake listener starting (MK_85_FINAL-18)
+2026-11-15 12:11:07  microphone online: cloud Gemini STT (gemini-flash-lite-latest)
+2026-11-15 12:11:19  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:11:22  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:11:32  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:11:38  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:11:44  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:11:59  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:12:03  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:12:14  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:12:26  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:12:46  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:12:51  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:13:09  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:13:45  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:13:51  the panel is up; handing it the microphone
+2026-11-15 12:16:58  microphone online: cloud Gemini STT (gemini-flash-lite-latest)
+2026-11-15 12:16:58  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:17:33  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:17:39  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:17:55  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:18:01  heard a sentence (1 word(s)) -> wake
+2026-11-15 12:18:10  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:18:22  heard a sentence (1 word(s)) -> wake
+2026-11-15 12:19:56  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:20:09  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:20:50  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:22:02  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:22:06  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:22:19  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:22:22  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:22:27  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:23:26  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:23:42  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:23:47  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:23:59  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:24:05  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:24:20  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:25:14  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:25:40  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:25:53  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:26:20  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:26:26  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:26:29  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:26:40  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:27:25  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:27:30  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:27:36  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:27:41  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:28:07  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:28:15  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:28:21  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:28:24  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:28:29  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:28:35  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:28:41  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:28:44  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:28:51  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:28:56  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:29:06  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:29:14  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:29:22  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:29:25  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:29:31  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:29:34  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:29:48  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:29:57  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:30:04  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:30:14  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:30:44  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:31:03  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:31:10  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:31:25  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:31:35  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:31:54  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:32:20  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:32:43  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:32:47  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:32:53  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:33:17  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:33:26  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:33:32  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:33:38  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:33:47  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:33:58  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:34:07  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:34:16  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:34:58  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:35:02  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:35:20  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:35:23  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:35:28  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:35:38  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:35:50  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:36:07  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:36:19  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:36:25  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:36:52  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:36:57  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:37:07  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:37:17  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:37:24  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:37:50  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:38:07  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:38:12  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:38:44  a sentence without 'jarvis' in it; ignored
+2026-11-15 12:39:53  a sentence without 'jarvis' in it; ignored
+2026-11-15 14:17:22  wake listener starting (MK_85_FINAL-19)
+2026-11-15 14:17:23  microphone online: cloud Gemini STT (gemini-flash-lite-latest)
+2026-11-15 14:17:30  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000023482\\base_library.zip'>
+2026-11-15 14:17:40  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000023482\\base_library.zip'>
+2026-11-15 14:17:45  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI000023482\\base_library.zip'>
+2026-11-15 14:17:45  SYSTEM: Cloud speech failed 3 times in a row - resting the microphone for 30 seconds before retrying.
+2026-11-15 14:18:14  starting the panel: C:\Users\alexa\Documents\Qoder\2026-10-03\2b42fa38\RELEASES\JARVIS-MK_85.exe
+2026-11-15 14:18:23  the panel closed
+2026-11-15 14:18:23  microphone online: cloud Gemini STT (gemini-flash-lite-latest)
+2026-11-15 14:18:48  starting the panel: C:\Users\alexa\Documents\Qoder\2026-10-03\2b42fa38\RELEASES\JARVIS-MK_85.exe
+2026-11-15 14:20:56  the panel closed
+2026-11-15 14:20:56  microphone online: cloud Gemini STT (gemini-flash-lite-latest)
+2026-11-15 14:22:28  wake listener starting (MK_85_FINAL-19)
+2026-11-15 14:22:28  microphone online: cloud Gemini STT (gemini-flash-lite-latest)
+2026-11-15 14:22:36  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI00003e342\\base_library.zip'>
+2026-11-15 14:26:05  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI00003e342\\base_library.zip'>
+2026-11-15 14:31:24  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI00003e342\\base_library.zip'>
+2026-11-15 14:31:24  SYSTEM: Cloud speech failed 3 times in a row - resting the microphone for 30 seconds before retrying.
+2026-11-15 14:31:57  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI00003e342\\base_library.zip'>
+2026-11-15 14:35:40  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI00003e342\\base_library.zip'>
+2026-11-15 14:35:46  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI00003e342\\base_library.zip'>
+2026-11-15 14:35:46  SYSTEM: Cloud speech failed 3 times in a row - resting the microphone for 30 seconds before retrying.
+2026-11-15 14:39:28  microphone error: Speech API request failed: <urlopen error [Errno 2] No such file or directory: 'C:\\Users\\alexa\\AppData\\Local\\Temp\\_MEI00003e342\\base_library.zip'>
+2026-11-15 20:33:21  wake listener starting (MK_85_FINAL-20)
+2026-11-15 20:33:21  microphone online: cloud Gemini STT (gemini-flash-lite-latest)
+2026-11-15 20:33:49  a sentence without 'jarvis' in it; ignored
+2026-11-15 20:34:22  a sentence without 'jarvis' in it; ignored
+2026-11-15 20:34:47  a sentence without 'jarvis' in it; ignored
+2026-11-15 20:35:12  a sentence without 'jarvis' in it; ignored
+2026-11-15 20:35:23  a sentence without 'jarvis' in it; ignored
+2026-11-15 20:35:41  a sentence without 'jarvis' in it; ignored
+2026-11-15 20:35:54  a sentence without 'jarvis' in it; ignored
+2026-11-15 20:35:59  a sentence without 'jarvis' in it; ignored
+2026-11-15 20:36:04  a sentence without 'jarvis' in it; ignored
+2026-11-15 20:36:18  a sentence without 'jarvis' in it; ignored
+2026-11-15 20:36:33  a sentence without 'jarvis' in it; ignored
+2026-11-15 20:36:37  a sentence without 'jarvis' in it; ignored
+2026-11-15 20:36:42  a sentence without 'jarvis' in it; ignored
+2026-11-15 20:36:56  a sentence without 'jarvis' in it; ignored
+2026-11-15 20:37:20  a sentence without 'jarvis' in it; ignored
+2026-11-15 20:37:28  a sentence without 'jarvis' in it; ignored
+2026-11-15 20:37:36  starting the panel: C:\Users\alexa\Documents\Qoder\2026-10-03\2b42fa38\RELEASES\JARVIS-MK_85.exe
+2026-11-15 20:37:48  the panel closed
+2026-11-15 20:37:48  microphone online: cloud Gemini STT (gemini-flash-lite-latest)
+2026-11-15 20:37:54  a sentence without 'jarvis' in it; ignored
+2026-11-15 20:38:00  a sentence without 'jarvis' in it; ignored
+2026-11-15 20:38:13  a sentence without 'jarvis' in it; ignored
+2026-11-15 20:38:28  a sentence without 'jarvis' in it; ignored
+2026-11-15 20:38:42  a sentence without 'jarvis' in it; ignored
+2026-11-15 20:38:51  a sentence without 'jarvis' in it; ignored
+2026-11-15 20:39:11  a sentence without 'jarvis' in it; ignored
+2026-11-15 20:39:16  a sentence without 'jarvis' in it; ignored
