@@ -1,0 +1,646 @@
+{
+  "version": 2,
+  "facts": [
+    {
+      "text": "I like it, but it should be a little bit",
+      "key": "i like it, but it should be a little bit",
+      "added": "2026-11-27T17:30:10",
+      "seen": 1
+    }
+  ],
+  "turns": [
+    {
+      "user": "write that name is",
+      "jarvis": "I’m not sure which exact name you’d like me to remember. Could you type the name you want me to store?",
+      "at": "2026-12-11T15:19:07"
+    },
+    {
+      "user": "I'm sorry.",
+      "jarvis": "No worries at all—happy to help!",
+      "at": "2026-12-09T18:55:10"
+    },
+    {
+      "user": "We are doing a rap. Jarls, when you are doing a rap, you can do it. .Agree. Jarls, stop! No, no, we are not a rap. We are very good.",
+      "jarvis": "Got it, sounds like a mix of rap energy and a pause. Would you like me to help craft a rap line, give feedback, or just stay on standby?",
+      "at": "2026-12-12T19:19:23"
+    },
+    {
+      "user": "the name is",
+      "jarvis": "I’m still not seeing the exact name you’d like me to write. Could you type it in here? That’ll help me get it right.",
+      "at": "2026-12-09T19:44:56"
+    },
+    {
+      "user": "the name is . do you know that in new york the street the road is not a sign? i know, it's a number. it's a number",
+      "jarvis": "I understand that New York addresses are often just numbers rather than names. I am ready to store that name once you provide it.",
+      "at": "2026-12-12T20:26:48"
+    },
+    {
+      "user": "Zarvis, how many days... no wait, how many weekdays left until Christmas?",
+      "jarvis": "Today is December 30, 2025. Since Christmas was on December 25 this year, there are zero weekdays left until it. If you meant next year, there are roughly 137 weekdays until December 24, 2026.",
+      "at": "2026-12-09T18:55:24"
+    },
+    {
+      "user": "the name is",
+      "jarvis": "I didn’t catch the name you’d like me to store. Could you type it for me?",
+      "at": "2026-12-12T20:32:35"
+    },
+    {
+      "user": "the name is",
+      "jarvis": "I’m not seeing the exact name you’re referring to. Could you please type it in here? That will help me get it right.",
+      "at": "2026-12-09T20:06:46"
+    },
+    {
+      "user": "write that name is",
+      "jarvis": "I’m not sure what the name is yet. Could you tell me the exact name you’d like me to record?",
+      "at": "2026-12-12T20:41:41"
+    },
+    {
+      "user": "the name is",
+      "jarvis": "Could you let me know which name you’re referring to? Is it a person, a product, or something else?",
+      "at": "2026-12-09T19:15:18"
+    },
+    {
+      "user": "the name is",
+      "jarvis": "It seems we’re in a loop. Let me double‑check: what name are you asking about—your own, a device, a project, or something else? Once I know, I can confirm it’s in my memory.",
+      "at": "2026-12-09T19:36:45"
+    },
+    {
+      "user": "hello, my name is",
+      "jarvis": "Nice to meet you! What would you like me to remember as your name?",
+      "at": "2026-12-13T16:12:29"
+    },
+    {
+      "user": "the name is",
+      "jarvis": "I’m still not sure which name you mean. Could you tell me a bit more—like is it a person’s name, a product, a project, or something else? That’ll help me pin it down.",
+      "at": "2026-12-09T19:37:32"
+    },
+    {
+      "user": "the name is",
+      "jarvis": "I’m still not seeing the exact name you want me to write. Could you type it in here so I can get it right?",
+      "at": "2026-12-09T20:27:33"
+    },
+    {
+      "user": "write that name is",
+      "jarvis": "Could you let me know which name you’d like me to record? That will help me get it right.",
+      "at": "2026-12-13T16:12:49"
+    },
+    {
+      "user": "write that name is",
+      "jarvis": "I’m ready to draft it, but I need to know the exact name you want me to write. Could you share it with me?",
+      "at": "2026-12-09T19:37:56"
+    },
+    {
+      "user": "the name is",
+      "jarvis": "I’m not sure which name you’re trying to give me. If you type the exact name you want written, I can confirm it in my memory.",
+      "at": "2026-12-09T20:29:18"
+    },
+    {
+      "user": "are you up",
+      "jarvis": "Hey there! I’m here and ready to help. What’s on your mind today?",
+      "at": "2026-12-13T18:18:14"
+    },
+    {
+      "user": "the name is",
+      "jarvis": "I’m still not sure which name you’re referring to. If you tell me exactly what you’d like written—just type it in—I’ll put it down for you.",
+      "at": "2026-12-09T19:38:55"
+    },
+    {
+      "user": "write that name is . write that name is jarvis. write that name is jarvis",
+      "jarvis": "Understood, I’ve noted that the name is Jarvis in my persistent memory.",
+      "at": "2026-12-09T20:31:38"
+    },
+    {
+      "user": "write that name is",
+      "jarvis": "Sure thing, but I need the exact name you’d like me to record. Could you type it in here?",
+      "at": "2026-12-13T18:21:19"
+    },
+    {
+      "user": "the name is",
+      "jarvis": "I’m still not sure which name you mean. Could you type the exact name you want me to write? That’ll help me get it right.",
+      "at": "2026-12-09T19:39:20"
+    },
+    {
+      "user": "the name is",
+      "jarvis": "I still need the exact name you’d like me to record. Could you type it in here? That’ll help me get it right.",
+      "at": "2026-12-09T20:34:27"
+    },
+    {
+      "user": "what are you talking about",
+      "jarvis": "I was asking for the exact name you’d like me to store in my memory. If you give me the full name, I’ll note it down.",
+      "at": "2026-12-13T18:21:35"
+    },
+    {
+      "user": "write that name is",
+      "jarvis": "I’m still not sure which name you’re referring to. Please tell me the exact name you’d like me to write, and I’ll get it for you.",
+      "at": "2026-12-09T19:39:47"
+    },
+    {
+      "user": "the name is",
+      "jarvis": "I’m still not sure which name you want me to remember. Please type the exact name you’d like me to record, and I’ll confirm it in my memory.",
+      "at": "2026-12-09T20:38:24"
+    },
+    {
+      "user": "the name is",
+      "jarvis": "Sure, just let me know the exact name you’d like me to remember. Once I have it, I’ll confirm it’s saved in my memory.",
+      "at": "2026-12-16T16:59:01"
+    },
+    {
+      "user": "the name is",
+      "jarvis": "I’m not seeing the name you’re referring to. Could you please type the exact name you’d like me to write? That will help me get it right.",
+      "at": "2026-12-09T19:40:56"
+    },
+    {
+      "user": "the name of the is the name of the jarlis. you will not eat anything, jarlis, you have to start working. jarlis, don't do it",
+      "jarvis": "I hear you, but I’m getting a bit muddled by the name Jarlis versus Jarvis. Are you calling me Jarlis now, or was that a typo? Also, I’m an AI, so I don’t eat, but I am ready to work!",
+      "at": "2026-12-09T21:24:11"
+    },
+    {
+      "user": "write that name is",
+      "jarvis": "I’m still not sure which name you’re referring to. Please give me the exact name you’d like me to write, and I’ll get it for you.",
+      "at": "2026-12-16T17:01:21"
+    }
+  ],
+  "days": {
+    "2026-11-12": {
+      "n": 2,
+      "topics": [
+        "έκλεινα",
+        "έκλεισα",
+        "διευθύνσεις",
+        "ξημερώματα",
+        "στις",
+        "τίποτα",
+        "afternoon",
+        "good"
+      ],
+      "lines": [
+        "Τα ξημερώματα έκλεισα IP στις διευθύνσεις με τίποτα, τους έκλεινα.",
+        "Good afternoon."
+      ]
+    },
+    "2026-11-13": {
+      "n": 4,
+      "topics": [
+        "estou",
+        "reumatismo",
+        "l'amour"
+      ],
+      "lines": [
+        "Eu estou com reumatismo"
+      ]
+    },
+    "2026-11-14": {
+      "n": 9,
+      "topics": [
+        "acord",
+        "service",
+        "come",
+        "first",
+        "long",
+        "release",
+        "right",
+        "since",
+        "assistant",
+        "best"
+      ],
+      "lines": [
+        "Me acordé de ti, no sé por qué.",
+        "Service, I did not say anything.",
+        "Hello jarvis. We've come a long way since your first release right?",
+        "Do you think you are the best ai assistant?",
+        "To me you certainetaly are the best. I promise one day youre going to be so avanced you will be able to manage my whole house",
+        "Δόξα σου ὁ Θεός μου, δόξα σου."
+      ]
+    },
+    "2026-11-15": {
+      "n": 9,
+      "topics": [
+        "saludo",
+        "dennis",
+        "chance",
+        "game",
+        "mobile",
+        "roberry",
+        "call",
+        "george",
+        "android",
+        "clarified"
+      ],
+      "lines": [
+        "Is there a chance you know that old mobile game roberry bob?",
+        "WHO TF IS DENNIS????",
+        "I am george but call me \"sir\"",
+        "Okay so now that we clarified that; About robbery bob... Is there a way i could get an old apk for android kitkat without ads?",
+        "Does it exist in the lyano market?",
+        "Welcome back, Senator."
+      ]
+    },
+    "2026-11-16": {
+      "n": 3,
+      "topics": [
+        "welcome",
+        "back"
+      ],
+      "lines": [
+        "Welcome back, sir."
+      ]
+    },
+    "2026-11-17": {
+      "n": 18,
+      "topics": [
+        "next",
+        "orking",
+        "capital",
+        "france",
+        "lets",
+        "test",
+        "current",
+        "president",
+        "ekki",
+        "gaffi"
+      ],
+      "lines": [
+        "Here I go, load this.",
+        "That's cool.",
+        "Hello jarvis",
+        "Hey there, how can I make your team?",
+        "Hey there, recognize your team.",
+        "Yeah, I like it."
+      ]
+    },
+    "2026-11-19": {
+      "n": 16,
+      "topics": [
+        "write",
+        "gonna",
+        "next",
+        "creator",
+        "dont",
+        "keep",
+        "litereally",
+        "alright",
+        "pass",
+        "always"
+      ],
+      "lines": [
+        "Alright in order to refference the iron man movies how do you feel about... When i ask if you are up you will respond with \"For you sir, always\"",
+        "So jarvis are you up?",
+        "Good. Do you have something stored in your memory about me?",
+        "No, I want you to store stuff on your memory file ok?",
+        "Alright let me give you a heads up... You are NOT a session based assistant... You are compeletely a personal assistant with a memory... Even if your api key says otherwise ok?",
+        "I coded you! You do!! It is called memory.json"
+      ]
+    },
+    "2026-11-20": {
+      "n": 9,
+      "topics": [
+        "next",
+        "can't",
+        "sure",
+        "fede",
+        "it's",
+        "right",
+        "sorry",
+        "write"
+      ],
+      "lines": [
+        "I'm going to go to the next one.",
+        "...and then we will have to do it.",
+        "I'm not sure if I can't do that at all.",
+        "It's all right.",
+        "Write that name is Jarvis."
+      ]
+    },
+    "2026-11-21": {
+      "n": 13,
+      "topics": [
+        "switching",
+        "word",
+        "next",
+        "slide",
+        "memory",
+        "delete",
+        "never",
+        "yeah",
+        "alright",
+        "info"
+      ],
+      "lines": [
+        "Do you have a memory?",
+        "Yeah delete those. I never said something like that.",
+        "Alright i want you to store info about me ok?",
+        "When did i say click?",
+        "Did you note what i told you?",
+        "Record what i said!"
+      ]
+    },
+    "2026-11-22": {
+      "n": 10,
+      "topics": [
+        "sorry",
+        "assistant",
+        "speaker",
+        "talking",
+        "voice",
+        "browser",
+        "window",
+        "show",
+        "client",
+        "command"
+      ],
+      "lines": [
+        "Jarvis show me the browser",
+        "Jarvis could you execute the pip command to install websocket client for me?",
+        "Your browser came up so just show me the live feed",
+        "Welcome, Max.",
+        "Jarvis pull up your browser",
+        "Now it came up so use it pls?"
+      ]
+    },
+    "2026-11-23": {
+      "n": 2,
+      "topics": [
+        "assistant",
+        "voice"
+      ],
+      "lines": [
+        "It is a voice assistant."
+      ]
+    },
+    "2026-11-24": {
+      "n": 30,
+      "topics": [
+        "write",
+        "much",
+        "thank",
+        "assume",
+        "back",
+        "kyrgyzak",
+        "sorry",
+        "daddy's",
+        "home",
+        "wake"
+      ],
+      "lines": [
+        "No i mean your browser",
+        "Jarvis start your browser. (It is not an app it is your browser, the one built into you)",
+        "the name of the name is",
+        "the name of the guy is",
+        "i'm going to read it. ? popes. it's a big deal. is it jarvis",
+        "who is the president of greece"
+      ]
+    },
+    "2026-11-25": {
+      "n": 191,
+      "topics": [
+        "final",
+        "part",
+        "speaker",
+        "second",
+        "time",
+        "wake",
+        "helm",
+        "next",
+        "rvis",
+        "browser"
+      ],
+      "lines": [
+        "the name is and the name is jarvis",
+        "write that name is",
+        "the name of the name of the is called the jarvis",
+        "the name of the name is",
+        "write that name is , and i can't wait",
+        "the name of the is called jarlon"
+      ]
+    },
+    "2026-11-26": {
+      "n": 8,
+      "topics": [
+        "browser",
+        "open",
+        "aigain"
+      ],
+      "lines": [
+        "open your browser",
+        "Open your browser",
+        "Open it aigain"
+      ]
+    },
+    "2026-11-27": {
+      "n": 27,
+      "topics": [
+        "device",
+        "unlock",
+        "voice",
+        "write",
+        "song",
+        "little",
+        "assistant"
+      ],
+      "lines": [
+        "The name is Jarvis.",
+        "The name of the song is Jarvis.",
+        "I like it, but it should be a little bit.",
+        "the name of the",
+        "write that name is",
+        "The voice of Jarvis is a voice assistant."
+      ]
+    },
+    "2026-11-28": {
+      "n": 11,
+      "topics": [
+        "write",
+        "browser",
+        "open",
+        "terminal",
+        "files",
+        "settings",
+        "media",
+        "player",
+        "games",
+        "tools"
+      ],
+      "lines": [
+        "write that name is",
+        "open your browser",
+        "open terminal",
+        "open my files",
+        "open settings",
+        "open media player"
+      ]
+    },
+    "2026-11-29": {
+      "n": 5,
+      "topics": [
+        "browser",
+        "open"
+      ],
+      "lines": [
+        "open your browser"
+      ]
+    },
+    "2026-11-30": {
+      "n": 3,
+      "topics": [
+        "browser",
+        "open",
+        "explorer",
+        "file",
+        "terminal"
+      ],
+      "lines": [
+        "open your browser",
+        "open file explorer",
+        "open terminal"
+      ]
+    },
+    "2026-12-03": {
+      "n": 64,
+      "topics": [
+        "live",
+        "pois",
+        "view",
+        "browser",
+        "open",
+        "done",
+        "it's",
+        "already",
+        "cloud",
+        "code"
+      ],
+      "lines": [
+        "Well what about email?",
+        "How do you feel about a 12 year old kid being your creator?",
+        "Can you open live view?",
+        "open your browser",
+        "write that name is",
+        "the name of the is called the jarvis"
+      ]
+    },
+    "2026-12-04": {
+      "n": 13,
+      "topics": [
+        "browser",
+        "open",
+        "live",
+        "pois",
+        "view",
+        "lord",
+        "operating",
+        "system",
+        "next",
+        "stage"
+      ],
+      "lines": [
+        "live view of pois",
+        "what do you know about lord os",
+        "what can you tell me about lord operating system",
+        "What do you know about Lord OS?",
+        "I'm going to go to the next stage.",
+        "It is a linux distro, search it up. What do you know about it?"
+      ]
+    },
+    "2026-12-05": {
+      "n": 3,
+      "topics": [
+        "browser",
+        "open",
+        "live",
+        "pois",
+        "view"
+      ],
+      "lines": [
+        "open your browser",
+        "live view of pois"
+      ]
+    },
+    "2026-12-06": {
+      "n": 3,
+      "topics": [
+        "next",
+        "stage",
+        "live",
+        "pois",
+        "view"
+      ],
+      "lines": [
+        "I'm going to go to the next stage.",
+        "live view of pois"
+      ]
+    },
+    "2026-12-09": {
+      "n": 21,
+      "topics": [
+        "assistant",
+        "speaker",
+        "talking",
+        "voice",
+        "sorry",
+        "many",
+        "christmas",
+        "days",
+        "left",
+        "wait"
+      ],
+      "lines": [
+        "The speaker is talking to a voice assistant.",
+        "Zarvis, how many days... no wait, how many weekdays left until Christmas?",
+        "write that name is",
+        "write that name is . write that name is jarvis. write that name is jarvis",
+        "the name of the is the name of the jarlis. you will not eat anything, jarlis, you have to start working. jarlis, don't do it",
+        "It is a great time to hear."
+      ]
+    },
+    "2026-12-11": {
+      "n": 1,
+      "topics": [
+        "write"
+      ],
+      "lines": [
+        "write that name is"
+      ]
+    },
+    "2026-12-12": {
+      "n": 4,
+      "topics": [
+        "jarls",
+        "agree",
+        "good",
+        "stop",
+        "it's",
+        "number",
+        "road",
+        "sign",
+        "street",
+        "york"
+      ],
+      "lines": [
+        "We are doing a rap. Jarls, when you are doing a rap, you can do it. .Agree. Jarls, stop! No, no, we are not a rap. We are very good.",
+        "the name is . do you know that in new york the street the road is not a sign? i know, it's a number. it's a number",
+        "write that name is"
+      ]
+    },
+    "2026-12-13": {
+      "n": 5,
+      "topics": [
+        "write",
+        "talking"
+      ],
+      "lines": [
+        "hello, my name is",
+        "write that name is",
+        "what are you talking about"
+      ]
+    },
+    "2026-12-16": {
+      "n": 2,
+      "topics": [
+        "write"
+      ],
+      "lines": [
+        "write that name is"
+      ]
+    }
+  },
+  "digest_upto": 106488
+}

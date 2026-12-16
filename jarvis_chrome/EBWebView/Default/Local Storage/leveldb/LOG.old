@@ -1,0 +1,9 @@
+2026/11/29-22:28:34.211 258c Reusing MANIFEST C:\Users\alexa\Documents\Qoder\2026-10-03\2b42fa38\RELEASES\jarvis_chrome\EBWebView\Default\Local Storage\leveldb/MANIFEST-000001
+2026/11/29-22:28:34.214 258c Recovering log #15
+2026/11/29-22:28:34.229 258c Reusing old log C:\Users\alexa\Documents\Qoder\2026-10-03\2b42fa38\RELEASES\jarvis_chrome\EBWebView\Default\Local Storage\leveldb/000015.log 
+2026/11/29-22:28:58.330 2f50 Level-0 table #18: started
+2026/11/29-22:28:58.340 2f50 Level-0 table #18: 44184 bytes OK
+2026/11/29-22:28:58.344 2f50 Delete type=0 #15
+2026/11/29-22:29:05.736 2f50 Level-0 table #20: started
+2026/11/29-22:29:05.753 2f50 Level-0 table #20: 56077 bytes OK
+2026/11/29-22:29:05.755 2f50 Delete type=0 #17

@@ -1,0 +1,25 @@
+{
+  "pin_hash": "",
+  "pin_salt": "",
+  "profiles": {
+    "jarvis_owner": {
+      "label": "JARVIS owner",
+      "assistant_name": "JARVIS",
+      "wake_word": "jarvis",
+      "use_wake_word": true,
+      "personality": "friendly",
+      "greeting": "",
+      "silent_mode": false,
+      "edge_voice": "en-GB-RyanNeural",
+      "piper_model": "en_GB-northern_english_male-medium.onnx",
+      "memory_file": "jarvis_memory.json"
+    }
+  },
+  "active_profile": "jarvis_owner",
+  "failed_attempts": 0,
+  "locked_until": 0,
+  "audit": [
+    "2026-11-12 17:12  created the initial owner profile"
+  ],
+  "wake_version": 15
+}

@@ -1,0 +1,97 @@
+<!doctype html><html><head><meta charset="utf-8">
+<title>JARVIS BROWSER</title><style>
+@font-face{font-family:Orbitron;font-weight:400;src:url("file:///C:/Users/alexa/AppData/Local/Temp/_MEI00003c502/fonts/Orbitron-Regular.ttf")}
+@font-face{font-family:Orbitron;font-weight:700;src:url("file:///C:/Users/alexa/AppData/Local/Temp/_MEI00003c502/fonts/Orbitron-Bold.ttf")}
+@font-face{font-family:Rajdhani;font-weight:400;src:url("file:///C:/Users/alexa/AppData/Local/Temp/_MEI00003c502/fonts/Rajdhani-Regular.ttf")}
+@font-face{font-family:Rajdhani;font-weight:600;src:url("file:///C:/Users/alexa/AppData/Local/Temp/_MEI00003c502/fonts/Rajdhani-SemiBold.ttf")}
+:root{--blue:#00a8ff;--hi:#4fd0ff;--dim:rgba(0,168,255,.35);--faint:rgba(0,168,255,.08);
+ --glow:0 0 6px rgba(0,168,255,.9),0 0 18px rgba(0,168,255,.45)}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;color:#fff;
+ font-family:Rajdhani,"Segoe UI",sans-serif;overflow-x:hidden}
+html{background-color:#000;background-image:linear-gradient(rgba(0,168,255,.06) 1px,transparent 1px),
+ linear-gradient(90deg,rgba(0,168,255,.06) 1px,transparent 1px);background-size:46px 46px}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;
+ background:radial-gradient(circle at 50% 38%,rgba(0,168,255,.14),transparent 60%)}
+.scan{position:fixed;inset:0;pointer-events:none;z-index:9;
+ background:repeating-linear-gradient(0deg,rgba(0,168,255,.035) 0 1px,transparent 1px 3px)}
+.band{position:fixed;top:0;left:0;right:0;height:72px;z-index:5;display:flex;
+ align-items:center;justify-content:space-between;padding:0 30px;
+ border-bottom:1px solid var(--dim);background:linear-gradient(180deg,rgba(0,168,255,.10),rgba(0,0,0,.85))}
+.name{font-family:Orbitron;font-weight:700;font-size:24px;letter-spacing:7px;text-shadow:var(--glow)}
+.sub{font-family:Orbitron;font-size:9px;letter-spacing:4px;color:var(--blue);margin-top:5px}
+.clock{font-family:Orbitron;font-weight:700;font-size:24px;letter-spacing:4px;text-align:right;text-shadow:var(--glow)}
+.date{font-family:Orbitron;font-size:9px;letter-spacing:3px;color:var(--blue);text-align:right}
+.main{padding:104px 30px 70px;display:flex;flex-direction:column;align-items:center;gap:24px}
+.stage{width:300px;height:300px;position:relative}
+.ring{position:absolute;border-radius:50%}
+.r1{inset:0;border:6px dotted rgba(0,168,255,.35);animation:spin 40s linear infinite}
+.r2{inset:22px;border:3px solid transparent;border-top-color:var(--blue);border-bottom-color:var(--blue);
+ animation:spin 9s linear infinite reverse;filter:drop-shadow(0 0 6px var(--blue))}
+.r3{inset:44px;border:10px solid transparent;border-left-color:rgba(0,168,255,.25);
+ border-right-color:rgba(0,168,255,.25);animation:spin 6s linear infinite}
+.r4{inset:70px;border:1px solid var(--dim)}
+.tri{position:absolute;inset:92px;animation:spin 14s linear infinite reverse}
+.tri svg{width:100%;height:100%;overflow:visible}
+.core{position:absolute;inset:112px;border-radius:50%;
+ background:radial-gradient(circle,#fff 0,#d8f3ff 25%,rgba(0,168,255,.9) 52%,rgba(0,168,255,0) 100%);
+ box-shadow:0 0 40px var(--blue);animation:pulse 3s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{50%{transform:scale(1.08)}}
+.state{font-family:Orbitron;font-size:10px;letter-spacing:6px;color:var(--blue);text-shadow:var(--glow);margin-top:-8px}
+.search{display:flex;width:min(720px,92vw);border:1px solid var(--blue);background:rgba(0,168,255,.06);
+ box-shadow:var(--glow),inset 0 0 20px rgba(0,168,255,.12);
+ clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px)}
+.search input{flex:1;background:transparent;border:0;outline:0;color:#fff;
+ font-family:Rajdhani;font-weight:600;font-size:19px;padding:15px 20px}
+.search input::placeholder{color:rgba(255,255,255,.5)}
+.search button{background:var(--blue);border:0;color:#000;font-family:Orbitron;font-weight:700;
+ padding:0 28px;cursor:pointer;letter-spacing:3px;font-size:12px}
+.panels{display:flex;gap:18px;width:min(720px,92vw);flex-wrap:wrap}
+.panel{position:relative;flex:1;min-width:260px;padding:14px 16px;border:1px solid var(--dim);
+ background:linear-gradient(135deg,rgba(0,168,255,.13),rgba(0,168,255,.03) 60%,rgba(0,168,255,.09));
+ transform:perspective(900px) rotateY(-6deg);animation:mat .9s cubic-bezier(.2,.8,.2,1) both}
+.panel:nth-child(2){transform:perspective(900px) rotateY(6deg);animation-delay:.15s}
+.panel:before,.panel:after{content:"";position:absolute;width:14px;height:14px;border:2px solid var(--blue)}
+.panel:before{top:-2px;left:-2px;border-right:0;border-bottom:0}
+.panel:after{bottom:-2px;right:-2px;border-left:0;border-top:0}
+@keyframes mat{0%{opacity:0;transform:perspective(900px) rotateY(-70deg) scaleY(.02);filter:brightness(4)}
+ 60%{opacity:1}100%{opacity:1}}
+.panel h3{margin:0 0 12px;font-family:Orbitron;font-size:10px;letter-spacing:4px;color:var(--blue);font-weight:700}
+.links,.hist{display:flex;flex-wrap:wrap;gap:8px}
+.links a,.hist a,.dim{color:#fff;text-decoration:none;border:1px solid var(--dim);padding:6px 11px;
+ font-size:14px;font-weight:600;background:rgba(0,0,0,.4)}
+.links a:hover,.hist a:hover{border-color:var(--blue);box-shadow:var(--glow)}
+.dim{color:rgba(255,255,255,.55);font-weight:400}
+.foot{position:fixed;bottom:14px;left:0;right:0;text-align:center;color:var(--blue);
+ font-family:Orbitron;font-size:9px;letter-spacing:4px;opacity:.7}
+</style></head><body><div class="scan"></div>
+<div class="band"><div><div class="name">J.A.R.V.I.S.</div>
+<div class="sub">BROWSER  //  MK 86 STARK  //  OWN PROFILE  ·  DEVICE-BOUND VAULT</div></div>
+<div><div class="clock" id="clock"></div><div class="date" id="date"></div></div></div>
+<div class="main">
+<div class="stage"><div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div>
+<div class="ring r4"></div><div class="tri"><svg viewBox="-50 -50 100 100">
+<polygon points="0,-50 43.3,25 -43.3,25" fill="none" stroke="#4fd0ff" stroke-width="2.5"
+ style="filter:drop-shadow(0 0 4px #00a8ff)"/></svg></div><div class="core"></div></div>
+<div class="state">◈ SYSTEMS ONLINE ◈</div>
+<form class="search" onsubmit="return go(event)">
+<input id="q" placeholder="Search the web or type an address, sir..." autofocus>
+<button type="submit">SEARCH</button></form>
+<div class="panels">
+<div class="panel"><h3>◤ BOOKMARKS</h3><div class="links"><span class="dim">NO BOOKMARKS YET · SAY "BOOKMARK THIS"</span></div></div>
+<div class="panel"><h3>◤ RECENT PAGES</h3><div class="hist"><a href="file:///C:/Users/alexa/Documents/Qoder/2026-10-03/JARVIS/RELEASES/jarvis_browser_home.html">file:///C:/Users/alexa/Documents/Qoder/2026-10-03/</a><a href="https://www.google.com/search?tbm=isch&amp;q=f">https://www.google.com/search?tbm=isch&q=f</a><a href="https://www.google.com/search?q=f">https://www.google.com/search?q=f</a><a href="file:///C:/Users/alexa/Documents/Qoder/2026-10-03/JARVIS/RELEASES/jarvis_browser_home.html">file:///C:/Users/alexa/Documents/Qoder/2026-10-03/</a><a href="https://webcams.windy.com/webcams/public/embed/player/1664117000/day">https://webcams.windy.com/webcams/public/embed/pla</a><a href="file:///C:/Users/alexa/Documents/Qoder/2026-10-03/JARVIS/RELEASES/jarvis_browser_home.html">file:///C:/Users/alexa/Documents/Qoder/2026-10-03/</a></div></div>
+</div></div>
+<div class="foot">JARVIS BROWSER  ·  BUILT INSIDE JARVIS  ·  GOOGLE STAYS UNDERNEATH</div>
+<script>
+function tick(){var d=new Date();
+ document.getElementById('clock').textContent=d.toLocaleTimeString('en-GB',{hour12:false});
+ document.getElementById('date').textContent=d.toLocaleDateString('en-GB',{weekday:'long',day:'2-digit',month:'long',year:'numeric'}).toUpperCase();}
+tick();setInterval(tick,1000);
+function go(e){e.preventDefault();var v=document.getElementById('q').value.trim();
+ if(!v)return false;
+ var url=/^(https?:\/\/|www\.|localhost|\d{1,3}(\.\d{1,3}){3})|^([a-z0-9-]+\.)+[a-z]{2,}/i.test(v)
+  ? (/^https?:\/\//i.test(v)?v:'https://'+v)
+  : 'https://www.google.com/search?q='+encodeURIComponent(v);
+ location.href=url;return false;}
+</script></body></html>

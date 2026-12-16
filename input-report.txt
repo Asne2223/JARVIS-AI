@@ -1,0 +1,25 @@
+JARVIS input report
+build      : MK_86_STARK
+why        : startup
+written    : 2026-12-13 18:17:54
+platform   : Windows-11-10.0.26300-SP0
+python     : 3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]
+tk         : Tk 8.6 / Tcl 8.6
+desktop    : XDG_CURRENT_DESKTOP=? XDG_SESSION_TYPE=?
+display    : DISPLAY=? WAYLAND_DISPLAY=?
+windowing  : win32
+override   : True
+fullscreen : 0
+state      : normal
+mapped     : 1
+viewable   : 1
+geometry   : 1920x1080+0+0
+screen     : 1920x1080
+focus_get  : .
+focus_disp : .
+entry map  : 0
+entry state: normal
+last field : None
+key count  : 0
+last key   : 
+osk visible: False

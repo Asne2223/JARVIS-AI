@@ -1,0 +1,22 @@
+JARVIS MK_86_STARK launch diagnostics
+written 2026-12-09 18:54:44
+
+heartbeat 4.46 s ago, 0 failed pass(es), loading screen down, panel parked no
+
+No heartbeat failure was recorded: the loop stopped without raising, which means a call inside it blocked.
+
+The Tk thread was here:
+  File "jarvis.py", line 47309, in <module>
+  File "jarvis.py", line 47292, in main
+  File "jarvis.py", line 26248, in run
+  File "jarvis.py", line 45510, in run
+  File "tkinter\__init__.py", line 1613, in mainloop
+  File "tkinter\__init__.py", line 2093, in __call__
+  File "tkinter\__init__.py", line 876, in callit
+  File "jarvis.py", line 39042, in _animation_loop
+  File "jarvis.py", line 42407, in _draw_hud
+  File "jarvis.py", line 42985, in _draw_stark
+  File "jarvis.py", line 43046, in _stark_static
+  File "jarvis.py", line 506, in wrapper
+  File "tkinter\__init__.py", line 3025, in create_line
+  File "tkinter\__init__.py", line 3007, in _create

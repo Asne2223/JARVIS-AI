@@ -1,0 +1,99 @@
+2026-11-24 18:59:53.021: [INFO] CurrentProfilePath: C:\Users\alexa\Documents\Qoder\2026-10-03\2b42fa38\RELEASES\jarvis_chrome\Default
+2026-11-24 18:59:53.021: [INFO] Profiles total count: 1
+2026-11-24 18:59:53.021: [INFO] Profile: name=Προφίλ 1 path=C:\Users\alexa\Documents\Qoder\2026-10-03\2b42fa38\RELEASES\jarvis_chrome\Default lastActive=2026-11-24T18:59:17.969Z
+2026-11-24 18:59:53.021: [INFO] LastUsedProfileDir: C:\Users\alexa\Documents\Qoder\2026-10-03\2b42fa38\RELEASES\jarvis_chrome\Default
+2026-11-24 18:59:53.021: [INFO] MostRecentlyActiveProfile: name=Προφίλ 1 path=C:\Users\alexa\Documents\Qoder\2026-10-03\2b42fa38\RELEASES\jarvis_chrome\Default lastActive=2026-11-24T18:59:17.969Z
+2026-11-24 18:59:53.021: [INFO] VisibilityChanged: 0
+2026-11-24 18:59:53.075: [INFO] OnDoneLoading sync enabled: 0
+2026-11-24 18:59:53.075: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-24 18:59:53.075: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-24 18:59:53.075: [INFO] BookmarksSnapshot Startup total=2 bar=2 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-24 18:59:53.078: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-11-24 18:59:57.841: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-11-24 18:59:57.849: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-11-24 18:59:57.852: [INFO] Primary account changed.
+2026-11-24 18:59:57.852: [INFO] OnPrimaryAccountChanged PrimaryAccountChangeEvent::Type::kSet
+2026-11-24 18:59:57.867: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-11-24 19:00:02.875: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.876: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.876: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.877: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.877: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.877: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.878: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.878: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.879: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.879: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.879: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.880: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.880: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.880: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.881: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.881: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.881: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.882: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.882: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.882: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.883: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.883: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.883: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.884: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.884: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.884: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.884: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.885: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.885: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.885: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.885: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.886: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.886: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.886: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.886: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.887: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.887: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.887: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.887: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.888: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.888: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.888: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.888: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.889: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.889: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.889: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.890: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.890: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.890: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.891: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.891: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.892: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.892: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.893: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.893: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.894: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.894: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.895: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.895: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.895: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.896: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.896: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.896: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.897: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.897: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.898: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.898: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.899: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:02.899: [INFO] BookmarkNodeAdded, ABU: 0
+2026-11-24 19:00:03.351: [INFO] Sync initialization duration: 5283ms
+2026-11-24 19:00:39.274: [INFO] BookmarksSnapshot Shutdown total=70 bar=30 other=5 mobile=34 showBar=0 showBarNTP=1
+2026-11-24 19:06:03.149: [INFO] CurrentProfilePath: C:\Users\alexa\Documents\Qoder\2026-10-03\2b42fa38\RELEASES\jarvis_chrome\Default
+2026-11-24 19:06:03.149: [INFO] Profiles total count: 1
+2026-11-24 19:06:03.149: [INFO] Profile: name=Προσωπικό path=C:\Users\alexa\Documents\Qoder\2026-10-03\2b42fa38\RELEASES\jarvis_chrome\Default lastActive=2026-11-24T19:05:36.078Z
+2026-11-24 19:06:03.149: [INFO] LastUsedProfileDir: C:\Users\alexa\Documents\Qoder\2026-10-03\2b42fa38\RELEASES\jarvis_chrome\Default
+2026-11-24 19:06:03.149: [INFO] MostRecentlyActiveProfile: name=Προσωπικό path=C:\Users\alexa\Documents\Qoder\2026-10-03\2b42fa38\RELEASES\jarvis_chrome\Default lastActive=2026-11-24T19:05:36.078Z
+2026-11-24 19:06:03.149: [INFO] VisibilityChanged: 0
+2026-11-24 19:06:03.228: [INFO] OnDoneLoading sync enabled: 1
+2026-11-24 19:06:03.228: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-24 19:06:03.228: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-24 19:06:03.228: [INFO] BookmarksSnapshot Startup total=70 bar=30 other=5 mobile=34 showBar=0 showBarNTP=1
+2026-11-24 19:06:03.392: [INFO] Sync initialization duration: 156ms
+2026-11-24 19:06:09.751: [INFO] BookmarksSnapshot Shutdown total=70 bar=30 other=5 mobile=34 showBar=0 showBarNTP=1

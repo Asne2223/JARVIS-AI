@@ -1,0 +1,27 @@
+JARVIS boot probe - MK_85_V2
+written at          : 2026-11-30 20:18:22
+python              : 3.14.6 (C:\Users\alexa\Documents\Qoder\2026-10-03\2b42fa38\RELEASES\JARVIS-MK_85.exe)
+
+folders:
+  started as : one file, art and assets packed inside it
+  program    : C:\Users\alexa\Documents\Qoder\2026-10-03\2b42fa38\RELEASES
+  art/assets : C:\Users\alexa\AppData\Local\Temp\_MEI000030a42
+  settings   : C:\Users\alexa\Documents\Qoder\2026-10-03\2b42fa38\RELEASES
+  icon       : jarvis.ico, jarvis_icon.png
+this process      : 2.6 s (interpreter + importing this file)
+since it unpacked : 42.7 s (the wait a double click pays)
+config            : C:\Users\alexa\Documents\Qoder\2026-10-03\2b42fa38\RELEASES\config.json (read)
+speech key        : present (groq)
+state files       : memory there, admin there, timers there
+panel font        : font Consolas, 10.00 px a character and a 22 px line at 11 pt, Consolas was not looked for, it is the Windows font, geometry left at the literals it was measured from - Consolas, the family every panel measurement was taken from
+graphics quality  : full
+sound out         : winsound (built into Windows)
+microphone        : 1 device(s), Windows records through waveIn
+hologram art      : C:\Users\alexa\AppData\Local\Temp\_MEI000030a42\hologram (368 picture(s))
+3d assets         : C:\Users\alexa\AppData\Local\Temp\_MEI000030a42\models3d (23 model(s))
+voice (Fish Audio): fish-audio-sdk 1.4.0
+   model          : s2.1-pro-free
+   reference      : 612b878b113047d9a770c069c8b4fdfe
+   key            : config.json
+   playback       : WAV through the same player as every other backend
+hand model        : C:\Users\alexa\AppData\Local\Temp\_MEI000030a42\hand_landmarker.task (there)
